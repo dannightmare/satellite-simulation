@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This project was made as my and my friend's first degree for Computer Science final project.
+This project was made as my friend and I's bachelor's degree of Computer Science final project.
 
 In this project, we created a visualization of earth as a simple sphere, and took starlink's TLE data from 2024 (when we were creating it) and we visualized the satellites around earth.
 Then we went on and pinpointed locations on earth, and we looked for the shortest path for a light signal to travel along the satellites to create a line of sight between the two ground stations.
@@ -16,8 +16,8 @@ This 'signal' passes through the satellites.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/<your-username>/SatelliteProject.git
-   cd SatelliteProject
+   git clone https://github.com/dannightmare/satellite-simulation.git
+   cd satellite-simulation
    ```
 
 2. Install Godot‑Python (the Godot‑3 Python runtime). Follow the instructions in the Godot‑Python repository to build the `pythonscript` module for your platform.
@@ -28,14 +28,15 @@ This 'signal' passes through the satellites.
    - Enable **DebugDraw**.
 
 4. Set up a Python virtual environment and install the required Python libraries:
-
+There are 3 directories inside the "addons" directory. One for each base OS. Pick the relevant one to you and set up a venv there.
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
-   pip install sgp4
+   pip install sgp4 dijkstar
    ```
 
 5. Run the project in Godot. Press **Play** to start the simulation.
+
 
 ## What this project is NOT
 
