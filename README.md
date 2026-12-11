@@ -12,18 +12,30 @@ Then we went on and pinpointed locations on earth, and we looked for the shortes
 As you can see, in this photo, we can see how the line follows the curvature of the earth, as opposed to being just a straight line.
 This 'signal' passes through the satellites.
 
-## Running
+## Installation
 
-This project uses Godot3 with the python module. This is because we didn't want to spend time learning a new scripting language for the project, namely GDScript.
-This allowed us to focus on developing our own code while being able to use Python libraries for handling complex math like sgp4.
-Unfortunately, the MacOS Godot3 runtime didn't work with the addons for some reason, so we developed it on Linux.
+1. Clone the repository
+   ```bash
+   git clone https://github.com/<your-username>/SatelliteProject.git
+   cd SatelliteProject
+   ```
 
-So to run this, you will need to:
-1. Clone the repository and open it through Godot3
-<!-- 2. Install the Godot3 python runtime -->
-<!-- 3. Manually install sgp4 and dijkstar libraries to the relevant directory -->
-<!--     In my case this directory was `addons/pythonscript/x11-64/include/python3.8` -->
-2. The pythonscript plugin along with the sgp4 and dijkstar plugins should already be available. Just press play and wait for the graph to setup (this takes around 40 seconds for a frame)
+2. Install Godot‑Python (the Godot‑3 Python runtime). Follow the instructions in the Godot‑Python repository to build the `pythonscript` module for your platform.
+
+3. Enable the `debug_draw` plugin:
+   - Open the project in Godot 3.x.
+   - Go to **Project → Project Settings → Plugins**.
+   - Enable **DebugDraw**.
+
+4. Set up a Python virtual environment and install the required Python libraries:
+
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install sgp4
+   ```
+
+5. Run the project in Godot. Press **Play** to start the simulation.
 
 ## What this project is NOT
 
